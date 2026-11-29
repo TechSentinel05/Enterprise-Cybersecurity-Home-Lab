@@ -1,6 +1,14 @@
 # Enterprise-Cybersecurity-Home-Lab
 Simulated enterprise network focused on network engineering, firewall administration, Linux hardening, vulnerability assessment, and security monitoring.
 
+## Network Architecture
+
+The proposed laboratory architecture consists of three isolated network segments managed by a centralized pfSense firewall.
+
+<p align="center">
+  <img src="network-architecture/topology.png" width="500" alt="Enterprise Network Topology">
+</p>
+
 ## Project Documentation
 
 1. [Network Architecture](network-architecture/)
