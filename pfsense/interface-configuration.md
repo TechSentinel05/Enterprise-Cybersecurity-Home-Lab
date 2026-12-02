@@ -40,6 +40,20 @@ VLAN tagging was not required because network segmentation is designed around se
 
 *Figure 1: pfSense console displaying the three configured network interfaces and their static IPv4 addresses.*
 
+### Temporary Management Configuration
+
+During the initial firewall deployment, Kali Linux
+was temporarily connected to the INTERNAL network
+to facilitate secure administrative access and
+configuration validation.
+
+Following the establishment of an internal
+management host, Kali Linux will be relocated to
+the EXTERNAL network to simulate an untrusted
+external system.
+
+This temporary configuration does not represent
+the final intended network topology.
 
 ## Connectivity Testing
 
