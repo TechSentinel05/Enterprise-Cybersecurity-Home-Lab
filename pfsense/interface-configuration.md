@@ -57,6 +57,23 @@ throughout this transition. This temporary placement
 represents the initial deployment phase rather than
 the intended final network architecture.
 
+### DMZ Interface Configuration
+
+The OPT1 interface was renamed to DMZ to establish
+a clearly identified security zone for vulnerable
+systems and simulated externally accessible services.
+
+The existing static IPv4 address of 192.168.20.1/24
+was preserved to maintain consistency with the
+original network architecture.
+
+Firewall policy enforcement and DMZ connectivity
+validation will be performed following endpoint
+deployment.
+
+![DMZ Configuration](../screenshots/pfsense-dmz-interface-configuration.png)
+
+
 ## Connectivity Testing
 
 Connectivity between Kali Linux and the pfSense LAN
