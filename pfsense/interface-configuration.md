@@ -43,7 +43,27 @@ VLAN tagging was not required because network segmentation is designed around se
 
 ## Connectivity Testing
 
-Pending testing.
+Connectivity between Kali Linux and the pfSense LAN
+interface was successfully established.
+
+| Parameter | Result |
+|---|---|
+| Source IP | 192.168.30.10 |
+| Destination IP | 192.168.30.1 |
+| Protocol | ICMP |
+| Packets transmitted | 4 |
+| Packets received | 4 |
+| Packet loss | 0% |
+| Average latency | 1.112 ms |
+| ARP resolution | Successful |
+
+![LAN Connectivity](../screenshots/kali-lan-connectivity-success.png)
+
+*Figure 2: Successful ICMP connectivity between Kali Linux and pfSense.*
+
+![ARP Capture](../screenshots/pfsense-arp-capture-success.png)
+
+*Figure 3: Successful ARP request and reply exchange captured using tcpdump on pfSense.*
 
 ## Troubleshooting
 
@@ -51,6 +71,21 @@ During installation, pfSense rebooted into the installation media instead of the
 
 This issue was resolved by removing the installation ISO from the virtual optical drive and prioritizing the virtual hard disk in the boot order.
 
+### NetworkManager Configuration Conflict
+
+During connectivity testing, Kali Linux failed to
+communicate with the pfSense LAN interface.
+
+Diagnostic commands revealed incomplete ARP resolution
+and an IPv4 configuration that reverted to its
+previous address.
+
+The issue was resolved by modifying the persistent
+NetworkManager connection profile using nmcli and
+reactivating the connection.
+
+Subsequent testing confirmed successful ARP resolution
+and ICMP connectivity with zero packet loss.
 
 ## Lessons Learned
 
