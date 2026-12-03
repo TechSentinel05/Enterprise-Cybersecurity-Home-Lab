@@ -17,7 +17,7 @@ Backup settings:
 - Backup SSH Keys: Enabled
 - Encryption: Enabled
 
-![Encrypted Configuration Backup](../screenshots/pfsense-encrypted-backup.png)
+![Encrypted Configuration Backup](../screenshots/pfsense-backup-configuration.png)
 
 ### File Permission Hardening
 
